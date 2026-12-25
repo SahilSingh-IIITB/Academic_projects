@@ -1,0 +1,237 @@
+sahils-MacBook-Air:hw_step3_systolic_array-3 sahilsingh$ ./run_full_rtl_pipeline.sh
+========================================
+1. GENERATING Q4.11 RTL VECTORS
+========================================
+Prepared RTL vectors in /Users/sahilsingh/Desktop/hw_step3_systolic_array-3/mem/full_pipeline
+Conv shapes: [(4, 193), (8, 89), (16, 37), (32, 11)]
+Golden logits: [ 8.426758 -4.008789 -2.970703 -6.07959  -6.234863 -5.928223]
+Golden predicted class: CW class_id= 0
+
+========================================
+2. CHECKING GENERATED MEMORY LAYOUT
+========================================
+FULL PIPELINE PACKAGE CHECK: PASS
+  physical unified array = 32 x 64 = 2048 PEs
+  CNN active kernel columns = 15
+  full-pipeline memory root = mem/full_pipeline
+  checked memory word counts = 32
+
+========================================
+3. COMPILING ALL RTL + FULL PIPELINE TB
+========================================
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:120: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+rtl/result_cache.v:121: warning: @* is sensitive to all 1 words in array 'pool_buf'.
+
+========================================
+4. RUNNING CYCLE-LEVEL RTL PIPELINE
+========================================
+========================================
+FULL RTL RADAR CLASSIFIER - END TO END
+Original core RTL logic preserved
+Physical CNN array = 32 x 64 = 2048 PEs
+========================================
+
+--- CONV0 (2 -> 4 channels, 400 -> 193 timesteps) ---
+CONV0 hardware vs expected (row/channel 0, first 8):
+  p=0  HW=2809 (0x0af9)  EXP=3106 (0x0c22)
+  p=1  HW=3721 (0x0e89)  EXP=3812 (0x0ee4)
+  p=2  HW=2894 (0x0b4e)  EXP=3003 (0x0bbb)
+  p=3  HW=2577 (0x0a11)  EXP=4142 (0x102e)
+  p=4  HW=3354 (0x0d1a)  EXP=2569 (0x0a09)
+  p=5  HW=2480 (0x09b0)  EXP=2551 (0x09f7)
+  p=6  HW=3368 (0x0d28)  EXP=3769 (0x0eb9)
+  p=7  HW=4977 (0x1371)  EXP=2354 (0x0932)
+Conv0 : MISMATCH (263 total)
+
+--- CONV1 (4 -> 8 channels, 193 -> 89 timesteps) ---
+CONV1 hardware vs expected (row/channel 0, first 8):
+  p=0  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=1  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=2  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=3  HW=737 (0x02e1)  EXP=590 (0x024e)
+  p=4  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=5  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=6  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=7  HW=0 (0x0000)  EXP=0 (0x0000)
+Conv1 : MISMATCH (243 total)
+
+--- CONV2 (8 -> 16 channels, 89 -> 37 timesteps) ---
+CONV2 hardware vs expected (row/channel 0, first 8):
+  p=0  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=1  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=2  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=3  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=4  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=5  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=6  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=7  HW=0 (0x0000)  EXP=0 (0x0000)
+Conv2 : MISMATCH (144 total)
+
+--- CONV3 (16 -> 32 channels, 37 -> 11 timesteps) ---
+CONV3 hardware vs expected (row/channel 0, first 8):
+  p=0  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=1  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=2  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=3  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=4  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=5  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=6  HW=0 (0x0000)  EXP=0 (0x0000)
+  p=7  HW=0 (0x0000)  EXP=0 (0x0000)
+Conv3 : MISMATCH (80 total)
+
+--- LSTM (11 timesteps x 32) ---
+LSTM final h/c, first 8 elements:
+  h[0] HW=286 EXP=270   c[0] HW=147 EXP=136
+  h[1] HW=-181 EXP=-183   c[1] HW=-810 EXP=-853
+  h[2] HW=-895 EXP=-889   c[2] HW=-477 EXP=-476
+  h[3] HW=-24 EXP=-24   c[3] HW=-11 EXP=-11
+  h[4] HW=16 EXP=16   c[4] HW=11 EXP=11
+  h[5] HW=2030 EXP=2032   c[5] HW=2800 EXP=2858
+  h[6] HW=-215 EXP=-231   c[6] HW=-108 EXP=-113
+  h[7] HW=-2042 EXP=-2042   c[7] HW=-22355 EXP=-22352
+LSTM  : MISMATCH (503 total)
+FC1 hardware vs expected (all 32):
+  [0] HW=-7006 EXP=0
+  [1] HW=-113 EXP=0
+  [2] HW=-2504 EXP=0
+  [3] HW=6096 EXP=6128
+  [4] HW=-1018 EXP=0
+  [5] HW=4884 EXP=4896
+  [6] HW=-5261 EXP=0
+  [7] HW=-3401 EXP=0
+  [8] HW=1322 EXP=1331
+  [9] HW=-3845 EXP=0
+  [10] HW=-1420 EXP=0
+  [11] HW=-4788 EXP=0
+  [12] HW=6360 EXP=6363
+  [13] HW=-3737 EXP=0
+  [14] HW=5675 EXP=5707
+  [15] HW=1246 EXP=1236
+  [16] HW=488 EXP=491
+  [17] HW=-2143 EXP=0
+  [18] HW=-6571 EXP=0
+  [19] HW=-4949 EXP=0
+  [20] HW=-6573 EXP=0
+  [21] HW=1603 EXP=1571
+  [22] HW=-1731 EXP=0
+  [23] HW=5045 EXP=5087
+  [24] HW=6784 EXP=6779
+  [25] HW=-4951 EXP=0
+  [26] HW=6137 EXP=6145
+  [27] HW=1927 EXP=1892
+  [28] HW=1174 EXP=1154
+  [29] HW=6132 EXP=6156
+  [30] HW=592 EXP=619
+  [31] HW=-1781 EXP=0
+FC1 note: hardware path uses the original FC array output directly; no separate RTL ReLU block is inserted.
+FC1   : MISMATCH (32 total)
+FC2 hardware logits vs expected:
+  logit[0] HW=32767 (Q4.11=15.999512) EXP=17258 (Q4.11=8.426758)
+  logit[1] HW=-105 (Q4.11=-0.051270) EXP=-8210 (Q4.11=-4.008789)
+  logit[2] HW=18020 (Q4.11=8.798828) EXP=-6084 (Q4.11=-2.970703)
+  logit[3] HW=1856 (Q4.11=0.906250) EXP=-12451 (Q4.11=-6.079590)
+  logit[4] HW=-14254 (Q4.11=-6.959961) EXP=-12769 (Q4.11=-6.234863)
+  logit[5] HW=-21668 (Q4.11=-10.580078) EXP=-12141 (Q4.11=-5.928223)
+FC2   : MISMATCH (6 total)
+
+========================================
+FINAL FULL PIPELINE RESULT
+========================================
+Stage status:
+  Conv0 : MISMATCH
+  Conv1 : MISMATCH
+  Conv2 : MISMATCH
+  Conv3 : MISMATCH
+  LSTM  : MISMATCH
+  FC1   : MISMATCH
+  FC2   : MISMATCH
+
+Expected final logits:
+  expected[0] = 17258 (Q4.11=8.426758)
+  expected[1] = -8210 (Q4.11=-4.008789)
+  expected[2] = -6084 (Q4.11=-2.970703)
+  expected[3] = -12451 (Q4.11=-6.079590)
+  expected[4] = -12769 (Q4.11=-6.234863)
+  expected[5] = -12141 (Q4.11=-5.928223)
+Expected class = 0
+Expected class name = CW
+
+Hardware/RTL final logits:
+  hardware[0] = 32767 (Q4.11=15.999512)
+  hardware[1] = -105 (Q4.11=-0.051270)
+  hardware[2] = 18020 (Q4.11=8.798828)
+  hardware[3] = 1856 (Q4.11=0.906250)
+  hardware[4] = -14254 (Q4.11=-6.959961)
+  hardware[5] = -21668 (Q4.11=-10.580078)
+Hardware predicted class = 0
+Hardware class name = CW
+Hardware class_id = 0
+
+FULL PIPELINE COMPLETE WITH MISMATCHES
+Total mismatches across all checked stages = 1271
+The hardware result above is the actual FC2 output produced after carrying RTL data through every stage.
+========================================
+tb/tb_full_pipeline.v:429: $finish called at 362656000 (1ps)
+sahils-MacBook-Air:hw_step3_systolic_array-3 sahilsingh$ 
